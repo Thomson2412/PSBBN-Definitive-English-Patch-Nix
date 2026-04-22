@@ -31,6 +31,7 @@
             tqdm
             PyICU
             pykakasi
+            pillow
           ]
         );
       in
